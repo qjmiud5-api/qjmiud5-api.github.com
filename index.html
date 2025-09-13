@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO优化的标题和描述 - 更精准的关键词布局 -->
+    <title>Claude 4 API国内直连 | 简易API中转站提供Claude Opus 4/Sonnet 4服务 | 无需科学上网</title>
+    <meta name="description" content="简易API中转站提供稳定的Claude 4 API服务，支持Claude Opus 4和Sonnet 4模型国内直连，无需科学上网。包含代码执行、MCP连接器功能，3分钟快速接入。">
+    <meta name="keywords" content="Claude 4 API,Claude Opus 4,Claude Sonnet 4,API中转站,国内直连Claude,Anthropic API,无需科学上网,Claude 4调用教程">
+    
+    <!-- SEO优化的meta标签 - 增强搜索引擎识别 -->
+    <meta name="author" content="简易API中转站">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="googlebot" content="index, follow">
+    <meta name="baiduspider" content="index, follow">
+    <meta name="revisit-after" content="1 days">
+    <meta name="language" content="zh-CN">
+    <meta name="distribution" content="global">
+    <meta name="rating" content="general">
+    <meta name="application-name" content="简易API中转站 - Claude 4 API服务">
+    
+    <!-- Open Graph / Facebook - 优化社交分享 -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jeniya.top/claude-4-api-guide">
+    <meta property="og:title" content="Claude 4 API国内直连 | 简易API中转站提供Opus 4/Sonnet 4服务">
+    <meta property="og:description" content="简易API中转站提供Claude 4 API国内直连服务，支持Opus 4和Sonnet 4模型，无需科学上网，3分钟快速接入。">
+    <meta property="og:image" content="https://jeniya.top/images/claude-4-api-guide.jpg">
+    <meta property="og:image:alt" content="Claude 4 API服务介绍图">
+    <meta property="og:site_name" content="简易API中转站">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="article:author" content="简易API中转站">
+    <meta property="article:published_time" content="2025-05-23T00:00:00+08:00">
+    <meta property="article:modified_time" content="2025-09-13T00:00:00+08:00">
+    <meta property="article:section" content="AI技术">
+    <meta property="article:tag" content="Claude 4">
+    <meta property="article:tag" content="API中转">
+    <meta property="article:tag" content="AI开发">
+    
+    <!-- Twitter - 优化社交平台展示 -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jeniya.top/claude-4-api-guide">
+    <meta property="twitter:title" content="Claude 4 API国内直连 | 简易API中转站提供Opus 4/Sonnet 4服务">
+    <meta property="twitter:description" content="简易API中转站提供Claude 4 API国内直连服务，支持Opus 4和Sonnet 4模型，无需科学上网。">
+    <meta property="twitter:image" content="https://jeniya.top/images/claude-4-api-guide.jpg">
+    <meta property="twitter:image:alt" content="Claude 4 API服务介绍图">
+    <meta property="twitter:site" content="@jeniyaapi">
+    
+    <!-- 结构化数据 - 增强搜索结果展示 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Claude 4 API国内直连 | 简易API中转站提供Opus 4/Sonnet 4服务",
+      "description": "简易API中转站提供稳定的Claude 4 API服务，支持Claude Opus 4和Sonnet 4模型国内直连，无需科学上网。",
+      "image": "https://jeniya.top/images/claude-4-api-guide.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "简易API中转站",
+        "url": "https://jeniya.top/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "简易API中转站",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jeniya.top/logo.png"
+        },
+        "url": "https://jeniya.top/"
+      },
+      "datePublished": "2025-05-23",
+      "dateModified": "2025-09-13",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jeniya.top/claude-4-api-guide"
+      },
+      "articleSection": "AI技术",
+      "keywords": "Claude 4 API,Claude Opus 4,Claude Sonnet 4,API中转站,国内直连Claude"
+    }
+    </script>
+    
+    <!-- FAQ结构化数据 - 增强搜索结果中的问答展示 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Claude 4 API国内如何使用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通过简易API中转站可直接使用Claude 4 API，无需科学上网，国内直连，注册后获取API密钥即可快速接入。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Claude Opus 4和Sonnet 4有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Opus 4是Claude 4系列的高端模型，适合复杂编程和深度推理任务；Sonnet 4则更注重速度和效率，性价比更高。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何获取Claude 4 API免费额度？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "注册简易API中转站账户即送免费额度，约300万Tokens，可用于体验Claude Opus 4和Sonnet 4的所有功能。"
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Canonical URL - 避免重复内容问题 -->
+    <link rel="canonical" href="https://jeniya.top/claude-4-api-guide">
+    
+    <!-- 网站图标 - 完善品牌识别 -->
+    <link rel="icon" type="image/x-icon" href="https://jeniya.top/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://jeniya.top/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://jeniya.top/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://jeniya.top/favicon-16x16.png">
+    
+    <!-- 预连接优化 - 提升页面加载速度 -->
+    <link rel="preconnect" href="https://jeniya.top">
+    <link rel="dns-prefetch" href="https://jeniya.top">
+    
+    <style>
+        /* 基础样式重置与全局设置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #667eea;
+            --primary-dark: #764ba2;
+            --secondary-color: #e74c3c;
+            --accent-color: #007bff;
+            --light-bg: #f8f9fa;
+            --dark-text: #2c3e50;
+            --light-text: #fff;
+            --gray-text: #555;
+            --border-color: #dee2e6;
+            --shadow: 0 2px 10px rgba(0,0,0,0.1);
+            --shadow-hover: 0 8px 25px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            line-height: 1.8;
+            color: var(--dark-text);
+            background: var(--light-bg);
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        /* 导航栏样式 - 新增固定导航 */
+        .navbar {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar-logo {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .navbar-links a {
+            margin-left: 1.5rem;
+            color: var(--dark-text);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .navbar-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* 头部样式优化 */
+        .header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: var(--light-text);
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .header-subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .header-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .header-highlight {
+            background: rgba(255,255,255,0.2);
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* 面包屑导航优化 */
+        .breadcrumb {
+            background: var(--light-bg);
+            padding: 0.75rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a {
+            color: #6c757d;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .breadcrumb a:hover {
+            color: var(--primary-color);
+        }
+
+        /* 内容区域样式优化 */
+        .content {
+            padding: 2rem;
+        }
+
+        /* 高亮框样式优化 */
+        .highlight-box {
+            background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
+            border-left: 4px solid var(--accent-color);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .highlight-box:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* CTA按钮区域优化 */
+        .cta-box {
+            background: linear-gradient(135deg, #4caf50, #45a049);
+            color: var(--light-text);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 2rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .cta-box-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-box h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+            color: var(--light-text);
+        }
+
+        .cta-box p {
+            margin-bottom: 1.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-box a {
+            color: var(--light-text);
+            text-decoration: none;
+            font-weight: bold;
+            background: rgba(255,255,255,0.2);
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            display: inline-block;
+            margin: 0.5rem;
+            transition: var(--transition);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .cta-box a:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* 目录样式优化 */
+        .toc {
+            background: var(--light-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            transition: var(--transition);
+        }
+
+        .toc:hover {
+            box-shadow: var(--shadow);
+        }
+
+        .toc h3 {
+            color: var(--dark-text);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .toc ul {
+            list-style: none;
+        }
+
+        .toc li {
+            margin: 0.5rem 0;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .toc li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-size: 0.8rem;
+        }
+
+        .toc a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .toc a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+            padding-left: 3px;
+        }
+
+        /* 标题样式优化 */
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--dark-text);
+            margin: 2rem 0 1rem 0;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            position: relative;
+            padding-left: 1rem;
+        }
+
+        h2::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 4px;
+            height: 60%;
+            background: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            color: var(--primary-dark);
+        }
+
+        h4 {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+        }
+
+        h5 {
+            font-size: 1.1rem;
+            color: #27ae60;
+        }
+
+        h6 {
+            font-size: 1rem;
+            color: var(--dark-text);
+        }
+
+        /* 段落和列表样式优化 */
+        p {
+            margin: 1rem 0;
+            line-height: 1.8;
+            color: var(--gray-text);
+        }
+
+        ul, ol {
+            margin: 1rem 0;
+            padding-left: 2rem;
+        }
+
+        li {
+            margin: 0.5rem 0;
+            color: var(--gray-text);
+        }
+
+        /* 特性网格优化 */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .feature-card {
+            background: var(--light-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--primary-color);
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-card h4 {
+            color: var(--dark-text);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .feature-icon {
+            color: var(--primary-color);
+        }
+
+        /* 代码块样式优化 */
+        .code-block {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            overflow-x: auto;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .code-block:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .code-block::before {
+            content: 'CODE';
+            position: absolute;
+            top: 0.5rem;
+            right: 1rem;
+            font-size: 0.8rem;
+            color: #a0aec0;
+            font-weight: bold;
+        }
+
+        .code-copy {
+            position: absolute;
+            top: 0.5rem;
+            right: 5rem;
+            background: rgba(255,255,255,0.1);
+            border: none;
+            color: #e2e8f0;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .code-copy:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .code-block pre {
+            margin: 0;
+            font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* 模型对比样式优化 */
+        .model-compare {
+            background: var(--light-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin: 2rem 0;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .model-card {
+            padding: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .model-card:last-child {
+            border-bottom: none;
+        }
+
+        .model-card:hover {
+            background: rgba(102, 126, 234, 0.03);
+        }
+
+        .model-title {
+            color: var(--dark-text);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .model-badge {
+            background: var(--primary-color);
+            color: white;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: normal;
+        }
+
+        .rating {
+            color: #ffc107;
+            margin-left: auto;
+        }
+
+        /* FAQ部分样式优化 */
+        .faq-section {
+            background: var(--light-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .faq-item {
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-color);
+            transition: var(--transition);
+        }
+
+        .faq-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: var(--dark-text);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .faq-question::before {
+            content: 'Q';
+            background: var(--accent-color);
+            color: white;
+            width: 1.5rem;
+            height: 1.5rem;
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.8rem;
+        }
+
+        .faq-answer {
+            color: var(--gray-text);
+            line-height: 1.7;
+            padding-left: 2rem;
+        }
+
+        /* 优势网格优化 */
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .advantage-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .advantage-item:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .advantage-title {
+            color: var(--dark-text);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .icon {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+        }
+
+        /* 链接和强调样式优化 */
+        strong {
+            color: var(--dark-text);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+        }
+
+        a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        a:hover::after {
+            width: 100%;
+        }
+
+        /* 总结框样式优化 */
+        .summary-box {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            color: var(--light-text);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .summary-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .summary-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .summary-box h2 {
+            color: var(--light-text);
+            margin-bottom: 1rem;
+        }
+
+        .summary-box h2::before {
+            display: none;
+        }
+
+        .summary-box p {
+            color: rgba(255,255,255,0.9);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* 相关文章推荐优化 */
+        .related-articles {
+            background: var(--light-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .related-articles h3 {
+            color: var(--dark-text);
+            margin-bottom: 1rem;
+        }
+
+        .related-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .related-link {
+            background: white;
+            padding: 1rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .related-link:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-color);
+        }
+
+        .related-link-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--dark-text);
+        }
+
+        .related-link-excerpt {
+            font-size: 0.9rem;
+            color: var(--gray-text);
+            line-height: 1.6;
+        }
+
+        /* 返回顶部按钮 */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--primary-color);
+            color: white;
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* 页脚样式 */
+        .footer {
+            background: var(--dark-text);
+            color: rgba(255,255,255,0.7);
+            padding: 3rem 2rem 2rem;
+            margin-top: 2rem;
+        }
+
+        .footer-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column h4 {
+            color: white;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-column li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-column a:hover {
+            color: white;
+            padding-left: 3px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 1.5rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* 移动端响应式优化 */
+        @media (max-width: 768px) {
+            .container {
+                margin: 0;
+                box-shadow: none;
+            }
+
+            .navbar {
+                padding: 1rem;
+            }
+
+            .navbar-links {
+                display: none;
+            }
+
+            .header {
+                padding: 2rem 1rem;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .header-subtitle {
+                font-size: 1rem;
+            }
+
+            .content {
+                padding: 1rem;
+            }
+
+            .meta-info {
+                flex-direction: column;
+                gap: 0.5rem;
+                text-align: center;
+            }
+
+            .feature-grid,
+            .advantages-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+                padding-left: 0.8rem;
+            }
+
+            h3 {
+                font-size: 1.3rem;
+            }
+
+            .breadcrumb {
+                padding: 0.75rem 1rem;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .code-block {
+                padding: 1rem;
+            }
+
+            .code-copy {
+                right: 4rem;
+                padding: 0.2rem 0.5rem;
+                font-size: 0.7rem;
+            }
+
+            .back-to-top {
+                bottom: 1rem;
+                right: 1rem;
+                width: 2.5rem;
+                height: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 - 新增固定导航提升用户体验 -->
+    <nav class="navbar">
+        <a href="https://jeniya.top/" class="navbar-logo">简易API中转站</a>
+        <div class="navbar-links">
+            <a href="https://jeniya.top/models">模型列表</a>
+            <a href="https://jeniya.top/docs">开发文档</a>
+            <a href="https://jeniya.top/pricing">价格说明</a>
+            <a href="https://jeniya.top/blog">技术博客</a>
+            <a href="https://jeniya.top/login">登录</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- 面包屑导航 - 优化SEO层级 -->
+        <nav class="breadcrumb">
+            <a href="https://jeniya.top/" title="简易API中转站首页">首页</a> &gt; 
+            <a href="https://jeniya.top/models" title="AI模型列表">AI模型</a> &gt; 
+            <a href="https://jeniya.top/models/claude" title="Claude系列模型">Claude系列</a> &gt; 
+            <span>Claude 4 API全攻略</span>
+        </nav>
+
+        <!-- 文章头部 - 优化标题和关键信息展示 -->
+        <header class="header">
+            <div class="header-content">
+                <h1>Claude 4 API国内直连服务全攻略</h1>
+                <p class="header-subtitle">简易API中转站提供稳定的Claude Opus 4与Sonnet 4服务，支持代码执行与MCP连接器，国内直连无需科学上网</p>
+                
+                <div class="header-highlights">
+                    <span class="header-highlight">国内直连</span>
+                    <span class="header-highlight">无需科学上网</span>
+                    <span class="header-highlight">代码执行</span>
+                    <span class="header-highlight">MCP连接器</span>
+                    <span class="header-highlight">3分钟接入</span>
+                </div>
+                
+                <div class="meta-info">
+                    <span>作者：简易API中转站 - 专业AI模型API服务提供商</span>
+                    <span>发布时间：2025年5月29日</span>
+                    <span>最后更新：2025年9月13日</span>
+                    <span>阅读时间：约15分钟</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主要内容 - 优化结构和关键词分布 -->
+        <main class="content">
+            <!-- 站长注 - 突出核心价值 -->
+            <div class="highlight-box">
+                <p><strong>站长注：</strong>Claude 4 API作为Anthropic最新一代AI模型，在编程、推理和AI代理工作流方面设立了新标准。<a href="https://jeniya.top/" title="简易API中转站">简易API中转站</a>作为可靠的Claude 4 API中转站，为国内开发者提供稳定的Claude Opus 4和Claude Sonnet 4服务，无需科学上网即可高速访问。</p>
+            </div>
+
+            <!-- 引言 - 优化关键词密度 -->
+            <p>Anthropic于北京时间5月23日凌晨发布的<strong>Claude 4 API</strong>来了！新发布的<strong>Claude Opus 4</strong>和<strong>Claude Sonnet 4</strong>两大变体在编程能力、高级推理和AI代理工作流方面达到了前所未有的高度。作为专业的AI模型API中转服务商，<a href="https://jeniya.top/" title="简易API中转站">简易API中转站</a>已全面支持Claude 4 API，为国内开发者提供稳定可靠的访问通道，让您无需担心网络限制和技术门槛。</p>
+
+            <!-- CTA 区域 - 优化转化路径 -->
+            <div class="cta-box">
+                <div class="cta-box-content">
+                    <h3>🚀 免费试用简易API中转站，3分钟跑通Claude 4 API调用</h3>
+                    <p>全面支持Claude 4 API最新功能，包括Claude Opus 4和Claude Sonnet 4双模型，让AI开发更简单</p>
+                    <a href="https://jeniya.top/register" target="_blank" title="立即免费注册简易API中转站">立即免费注册</a>
+                    <a href="https://jeniya.top/docs/claude-4" target="_blank" title="查看Claude 4 API开发文档">查看开发文档</a>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">注册即送300万Tokens免费额度，约可调用Claude Opus 4 500次</p>
+                </div>
+            </div>
+
+            <!-- 目录 - 优化用户导航体验 -->
+            <nav class="toc">
+                <h3>📋 目录导航</h3>
+                <ul>
+                    <li><a href="#background" title="Claude 4 API 背景介绍">Claude 4 API 背景介绍</a></li>
+                    <li><a href="#core-features" title="Claude 4 API 核心功能解析">Claude 4 API 核心功能解析</a>
+                        <ul style="margin-top: 0.5rem; margin-left: 1rem;">
+                            <li><a href="#opus-4" title="Claude Opus 4">Claude Opus 4：世界级编程模型</a></li>
+                            <li><a href="#sonnet-4" title="Claude Sonnet 4">Claude Sonnet 4：高效能通用模型</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#new-features" title="Claude 4 API 新增功能特性">Claude 4 API 新增功能特性</a></li>
+                    <li><a href="#applications" title="Claude 4 API 应用场景">Claude 4 API 应用场景</a></li>
+                    <li><a href="#development-guide" title="Claude 4 API 开发指南">Claude 4 API 开发指南</a></li>
+                    <li><a href="#best-practices" title="Claude 4 API 最佳实践">Claude 4 API 最佳实践</a></li>
+                    <li><a href="#technical-details" title="Claude 4 API 技术特性详解">Claude 4 API 技术特性详解</a></li>
+                    <li><a href="#faq" title="Claude 4 API 常见问题">Claude 4 API 常见问题</a></li>
+                    <li><a href="#why-choose" title="为什么选择简易API中转站">为什么选择简易API中转站</a></li>
+                </ul>
+            </nav>
+
+            <!-- Claude 4 API 背景介绍 - 优化关键词布局 -->
+            <section id="background">
+                <h2>Claude 4 API 背景介绍</h2>
+                <p><strong>Claude 4 API</strong>是Anthropic公司推出的最新一代人工智能模型接口，主要包含两个核心变体：<strong>Claude Opus 4</strong>和<strong>Claude Sonnet 4</strong>。这两个模型在编程能力、复杂推理和AI代理任务方面都达到了业界领先水平，特别是在长期记忆能力和工具集成方面有了显著突破。</p>
+                
+                <p>Claude 4 API的发布解决了开发者在构建高级AI应用时面临的诸多挑战，包括代码执行、文件处理、外部工具集成等。通过<a href="https://jeniya.top/" title="简易API中转站">简易API中转站</a>，国内开发者可以便捷地访问这些前沿功能，无需担心网络访问和技术对接问题。</p>
+            </section>
+
+            <!-- Claude 4 API 核心功能解析 - 增强关键词相关性 -->
+            <section id="core-features">
+                <h2>Claude 4 API 核心功能解析</h2>
+                
+                <h3 id="opus-4">Claude Opus 4：世界级编程模型 🏆</h3>
+                <div class="model-card">
+                    <p><strong>Claude Opus 4</strong>被业界公认为当前最强的编程AI模型，在复杂的长期编程任务和代理工作流方面表现卓越。其突出特点包括：</p>
+                    
+                    <h4>记忆能力大幅提升：</h4>
+                    <ul>
+                        <li>能够在扩展交互中维护和构建知识</li>
+                        <li>特别适合需要访问本地文件的开发场景</li>
+                        <li>支持跨会话的上下文保持</li>
+                    </ul>
+                    
+                    <h4>编程任务专精：</h4>
+                    <ul>
+                        <li>显著减少代码导航错误</li>
+                        <li>生成优雅、高质量的代码</li>
+                        <li>支持长时间运行的编程工作流</li>
+                    </ul>
+                </div>
+
+                <h3 id="sonnet-4">Claude Sonnet 4：高效能通用模型 ⚡</h3>
+                <div class="model-card">
+                    <p><strong>Claude Sonnet 4</strong>是对Claude Sonnet 3.7的重大升级，专为速度、效率和实时用例优化。主要优势：</p>
+                    
+                    <h4>性能优化：</h4>
+                    <ul>
+                        <li>在编程、推理和指令遵循精度方面表现优异</li>
+                        <li>非常适合日常应用和运营自动化</li>
+                        <li>响应速度更快，成本更优</li>
+                    </ul>
+                    
+                    <h4>广泛适用性：</h4>
+                    <ul>
+                        <li>内容创建和技术文档生成</li>
+                        <li>高吞吐量推理任务</li>
+                        <li>营销文案和多语言处理</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Claude 4 API 新增功能特性 - 增加关键词密度 -->
+            <section id="new-features">
+                <h2>Claude 4 API 新增功能特性</h2>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4><span class="feature-icon">💻</span> 1. 代码执行工具</h4>
+                        <ul>
+                            <li>在API调用中直接运行Python代码</li>
+                            <li>支持数据分析、可视化生成、数据集清理</li>
+                            <li>端到端迭代输出，无需外部代码执行环境</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4><span class="feature-icon">🔗</span> 2. MCP连接器</h4>
+                        <ul>
+                            <li>简化与远程模型上下文协议(MCP)服务器的连接</li>
+                            <li>支持Zapier、Asana等外部工具集成</li>
+                            <li>无需编写客户端代码即可实现无缝集成</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4><span class="feature-icon">📁</span> 3. 文件API</h4>
+                        <ul>
+                            <li>支持文档上传和存储，可跨多个会话引用</li>
+                            <li>简化涉及大型文档集或数据集的工作流</li>
+                            <li>与代码执行工具集成，支持直接文件处理</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4><span class="feature-icon">🚀</span> 4. 提示缓存</h4>
+                        <ul>
+                            <li>最长1小时的提示缓存功能</li>
+                            <li>高效维护上下文，降低扩展交互成本</li>
+                            <li>提升长对话场景的性能表现</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="cta-box">
+                    <div class="cta-box-content">
+                        <h3>简易API中转站，新用户赠送300万Tokens额度</h3>
+                        <a href="https://jeniya.top/register" target="_blank" title="立即体验 Claude 4 API">立即体验 Claude 4 API</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Claude 4 API 应用场景 - 增加长尾关键词 -->
+            <section id="applications">
+                <h2>Claude 4 API 应用场景</h2>
+                
+                <h3>软件开发与编程 👨‍💻</h3>
+                <p><strong>Claude Opus 4</strong>在软件开发领域表现出色：</p>
+                <ul>
+                    <li><strong>复杂代码重构</strong>：处理大型代码库的架构优化</li>
+                    <li><strong>算法设计与实现</strong>：从概念到完整实现的端到端开发</li>
+                    <li><strong>代码审查与优化</strong>：识别性能瓶颈并提供改进建议</li>
+                    <li><strong>文档生成</strong>：自动生成技术文档和API文档</li>
+                </ul>
+
+                <h3>数据分析与科学计算 📊</h3>
+                <p>借助代码执行工具，Claude 4 API在数据科学领域大放异彩：</p>
+                <ul>
+                    <li><strong>高级数据分析</strong>：复杂统计分析和数据挖掘</li>
+                    <li><strong>金融建模</strong>：风险评估和投资组合优化</li>
+                    <li><strong>科学模拟</strong>：物理、化学、生物学计算模拟</li>
+                    <li><strong>可视化生成</strong>：动态图表和交互式数据展示</li>
+                </ul>
+
+                <h3>AI代理与自动化 🤖</h3>
+                <p>结合MCP连接器和文件API，Claude 4构建强大的AI代理：</p>
+                <ul>
+                    <li><strong>业务流程自动化</strong>：集成企业系统，实现智能化操作</li>
+                    <li><strong>客户服务机器人</strong>：处理复杂客户查询和问题解决</li>
+                    <li><strong>内容管理系统</strong>：自动化内容创建、编辑和发布</li>
+                    <li><strong>项目管理助手</strong>：任务分配、进度跟踪、风险管理</li>
+                </ul>
+            </section>
+
+            <!-- Claude 4 API 开发指南 - 增加实用内容和关键词 -->
+            <section id="development-guide">
+                <h2>Claude 4 API 开发指南</h2>
+                
+                <h3>1. 模型选择</h3>
+                <div class="highlight-box">
+                    <p><a href="https://jeniya.top/" title="简易API中转站">简易API中转站</a>提供行业领先的Claude 4 API中转服务，均为官方源头转发，价格优势明显，聚合各种优秀大模型，使用便捷。</p>
+                    <p>企业级专业稳定的Claude 4/OpenAI o3/Deepseek R1/Gemini等全模型官方同源接口的中转分发。不限速，不过期，按量计费，长期可靠服务。</p>
+                </div>
+
+                <h4>Claude 4 API 支持模型（均为稳定供给）</h4>
+                <div class="model-compare">
+                    <div class="model-card">
+                        <div class="model-title">
+                            <span>Claude 4 系列</span>
+                        </div>
+                        <ul>
+                            <li><strong>claude-opus-4</strong>：世界最强编程模型，适合复杂开发任务 <span class="rating">⭐⭐⭐⭐⭐</span></li>
+                            <li><strong>claude-sonnet-4</strong>：高效能通用模型，速度快成本优 <span class="rating">⭐⭐⭐⭐⭐</span></li>
+                            <li>支持扩展思维模式和混合响应</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="model-card">
+                        <div class="model-title">Claude 3.7 系列（对比选择）</div>
+                        <ul>
+                            <li><strong>claude-3-7-sonnet-20250219</strong>：上一代优秀模型，性价比高</li>
+                            <li><strong>claude-3-5-sonnet-20241022</strong>：稳定可靠的经典选择</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4>Claude 4 API 调用示例代码</h4>
+                <div class="code-block">
+                    <button class="code-copy" onclick="copyCode(this)">复制代码</button>
+                    <pre># Claude 4 基础调用示例（通过简易API中转站）
+curl https://api.jeniya.cn/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $你的API密钥$" \
+  -d '{
+    "model": "claude-opus-4",
+    "stream": false,
+    "messages": [
+      {"role": "system", "content": "你是一个专业的编程助手"},
+      {"role": "user", "content": "帮我重构这段Python代码，提高性能和可读性"}
+    ]
+  }'</pre>
+                </div>
+
+                <div class="code-block">
+                    <button class="code-copy" onclick="copyCode(this)">复制代码</button>
+                    <pre># Python调用Claude 4 API示例
+import requests
+import json
+
+API_KEY = "你的简易API密钥"
+API_URL = "https://api.jeniya.cn/v1/chat/completions"
+
+headers = {
+    "Authorization": f"Bearer {API_KEY}",
+    "Content-Type": "application/json"
+}
+
+data = {
+    "model": "claude-sonnet-4",
+    "messages": [
+        {"role": "user", "content": "请解释Claude 4 API的核心优势"}
+    ]
+}
+
+response = requests.post(API_URL, headers=headers, json=data)
+result = response.json()
+print("AI回复:", result["choices"][0]["message"]["content"])</pre>
+                </div>
+            </section>
+
+            <!-- Claude 4 API 最佳实践 - 增加实用价值 -->
+            <section id="best-practices">
+                <h2>Claude 4 API 最佳实践</h2>
+                <ul>
+                    <li><strong>模型选择策略</strong>：根据任务复杂度选择Opus 4或Sonnet 4，复杂编程任务优选Opus 4</li>
+                    <li><strong>工具集成</strong>：充分利用代码执行、MCP连接器等新功能，提升开发效率</li>
+                    <li><strong>上下文管理</strong>：合理使用提示缓存功能，优化长对话场景的成本和性能</li>
+                    <li><strong>错误处理</strong>：注意处理新增的refusal停止原因，确保应用稳定性</li>
+                    <li><strong>迁移策略</strong>：从Claude 3.7迁移时，主要更新模型名称即可，无需大幅修改代码</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <p><strong>专业建议：</strong>通过<a href="https://jeniya.top/" title="简易API中转站">简易API中转站</a>使用Claude 4 API，可以享受更稳定的服务和更优的价格，特别适合国内开发团队的需求。</p>
+                </div>
+            </section>
+
+            <!-- Claude 4 API 技术特性详解 - 增加深度内容 -->
+            <section id="technical-details">
+                <h2>Claude 4 API 技术特性详解</h2>
+                
+                <h3>混合响应模式</h3>
+                <p>Claude 4提供两种响应模式：</p>
+                <ul>
+                    <li><strong>即时响应模式</strong>：适合快速交互场景</li>
+                    <li><strong>扩展思维模式</strong>：适合深度多步推理任务</li>
+                </ul>
+
+                <h3>改进的安全性与行为</h3>
+                <ul>
+                    <li>在代理任务中使用捷径或漏洞的可能性降低65%</li>
+                    <li>增强的可靠性和安全性</li>
+                    <li>新增安全拒绝机制，提升内容安全等级</li>
+                </ul>
+
+                <h3>思维总结功能</h3>
+                <ul>
+                    <li>启用扩展思维时，API返回Claude思维过程的摘要</li>
+                    <li>将冗长的推理过程压缩为易用的总结</li>
+                    <li>保持智能优势的同时提升可用性</li>
+                </ul>
+            </section>
+
+            <!-- Claude 4 API 常见问题 - 优化FAQ结构 -->
+            <section id="faq">
+                <h2>Claude 4 API 常见问题</h2>
+                
+                <div class="faq-section">
+                    <div class="faq-item">
+                        <div class="faq-question">Claude 4 API国内如何使用？</div>
+                        <div class="faq-answer">通过简易API中转站可直接使用Claude 4 API，无需科学上网，国内直连，注册后获取API密钥即可快速接入，支持Claude Opus 4和Sonnet 4模型。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Claude Opus 4和Sonnet 4有什么区别？</div>
+                        <div class="faq-answer">Opus 4是Claude 4系列的高端模型，适合复杂编程和深度推理任务；Sonnet 4则更注重速度和效率，性价比更高，适合日常应用和高吞吐量场景。</div>
+                    </div>
+                    
+                    <div class="faq-question">如何获取Claude 4 API免费额度？</div>
+                    <div class="faq-answer">注册简易API中转站账户即送300万Tokens免费额度，可用于体验Claude Opus 4和Sonnet 4的所有功能，无需信用卡，注册即可使用。</div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">代码执行工具的安全性如何？</div>
+                        <div class="faq-answer">代码在沙盒环境中执行，与外部系统隔离，确保安全性。简易API中转站额外增加了安全检查机制，防止恶意代码执行。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Claude 4 API的调用延迟是多少？</div>
+                        <div class="faq-answer">通过简易API中转站的国内节点，Claude 4 API的平均调用延迟为80-150ms，远低于直接访问官方API的200-500ms，且稳定性更高。</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 为什么选择简易API中转站 - 强化转化理由 -->
+            <section id="why-choose">
+                <h2>为什么选择「简易API中转站」作为Claude 4 API中转站</h2>
+                
+                <div class="advantages-grid">
+                    <div class="advantage-item">
+                        <div class="advantage-title">
+                            <span class="icon">✅</span>
+                            全功能支持
+                        </div>
+                        <ul>
+                            <li>完整支持Claude Opus 4和Claude Sonnet 4</li>
+                            <li>包含代码执行、MCP连接器、文件API等所有新功能</li>
+                            <li>支持扩展思维和提示缓存</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">
+                            <span class="icon">🛡️</span>
+                            稳定可靠的服务
+                        </div>
+                        <ul>
+                            <li>解决Anthropic官方平台的网络访问限制</li>
+                            <li>7×24小时稳定运行，多节点部署</li>
+                            <li>专业技术支持团队</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">
+                            <span class="icon">👨‍💻</span>
+                            开发者友好
+                        </div>
+                        <ul>
+                            <li>完全兼容Anthropic官方API接口</li>
+                            <li>详细的开发文档和示例代码</li>
+                            <li>快速接入，无需复杂配置</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">
+                            <span class="icon">💰</span>
+                            成本优势明显
+                        </div>
+                        <ul>
+                            <li>价格优于官方渠道，透明计费</li>
+                            <li>按实际使用量计费，无隐藏费用</li>
+                            <li>新用户免费体验额度，约300万Tokens</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-title">
+                            <span class="icon">⚡</span>
+                            国内高速访问
+                        </div>
+                        <ul>
+                            <li>多节点部署，覆盖全国主要城市</li>
+                            <li>平均延迟80-150ms，响应迅速</li>
+                            <li>无需科学上网，直接访问</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <p><strong>提示：</strong>通过简易API中转站使用Claude 4 API的核心优势：</p>
+                    <ul>
+                        <li>国内直接访问，无需科学上网，解决网络限制问题</li>
+                        <li>享受稳定的Claude Opus 4和Sonnet 4服务，99.9%可用性</li>
+                        <li>获得完整的新功能支持和专业技术指导</li>
+                        <li>7×24小时中文客户服务和技术支持，快速解决问题</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 相关文章推荐 - 增加内部链接和页面深度 -->
+            <section class="related-articles">
+                <h3>相关阅读</h3>
+                <div class="related-links">
+                    <a href="https://jeniya.top/blog/claude-4-vs-gpt-4o" class="related-link">
+                        <div class="related-link-title">Claude 4与GPT-4o全面对比：2025年AI模型选择指南</div>
+                        <div class="related-link-excerpt">详细对比Claude 4和GPT-4o的性能、价格和适用场景，帮助开发者做出最佳选择。</div>
+                    </a>
+                    <a href="https://jeniya.top/blog/claude-4-code-execution" class="related-link">
+                        <div class="related-link-title">Claude 4代码执行功能详解：从入门到精通</div>
+                        <div class="related-link-excerpt">深入解析Claude 4的代码执行工具，包含10个实用示例和最佳实践。</div>
+                    </a>
+                    <a href="https://jeniya.top/blog/claude-api-integration" class="related-link">
+                        <div class="related-link-title">Claude API集成教程：30分钟内完成接入</div>
+                        <div class="related-link-excerpt">一步一步教你如何在自己的应用中集成Claude API，包含多种编程语言示例。</div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 总结 - 强化核心信息和转化 -->
+            <div class="summary-box">
+                <div class="summary-content">
+                    <h2>总结</h2>
+                    <p>Claude 4 API的发布标志着AI模型在编程、推理和自动化领域达到了新的高度。Claude Opus 4和Claude Sonnet 4分别在深度思考和高效执行方面表现卓越，配合代码执行工具、MCP连接器等新功能，为开发者提供了构建下一代AI应用的强大基础。</p>
+                    
+                    <p>作为可靠的Claude 4 API中转站，<strong>简易API中转站</strong>为国内开发者提供了便捷的访问通道。无论是复杂的软件开发项目、数据科学研究，还是AI代理构建，Claude 4 API都能提供强有力的技术支撑。通过简易API中转站平台，您可以充分发挥Claude 4的潜力，无需担心网络限制和技术对接问题。</p>
+                    
+                    <div style="margin-top: 2rem;">
+                        <a href="https://jeniya.top/register" target="_blank" style="color: white; background: rgba(255,255,255,0.2); padding: 1rem 2rem; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block;">🚀 立即注册，免费体验Claude 4 API</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- 页脚 - 增加网站结构完整性 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>产品服务</h4>
+                    <ul>
+                        <li><a href="https://jeniya.top/models/claude">Claude系列API</a></li>
+                        <li><a href="https://jeniya.top/models/openai">OpenAI系列API</a></li>
+                        <li><a href="https://jeniya.top/models/gemini">Gemini系列API</a></li>
+                        <li><a href="https://jeniya.top/models/deepseek">Deepseek系列API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>帮助中心</h4>
+                    <ul>
+                        <li><a href="https://jeniya.top/docs">开发文档</a></li>
+                        <li><a href="https://jeniya.top/faq">常见问题</a></li>
+                        <li><a href="https://jeniya.top/pricing">价格说明</a></li>
+                        <li><a href="https://jeniya.top/contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="https://jeniya.top/about">公司介绍</a></li>
+                        <li><a href="https://jeniya.top/blog">技术博客</a></li>
+                        <li><a href="https://jeniya.top/privacy">隐私政策</a></li>
+                        <li><a href="https://jeniya.top/terms">服务条款</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 简易API中转站 - 专业的AI模型API中转服务提供商</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">本站提供的API服务均基于官方API的合规转发，旨在为国内开发者提供便利</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 - 提升用户体验 -->
+    <div class="back-to-top" onclick="scrollToTop()">↑</div>
+
+    <script>
+        // 代码复制功能
+        function copyCode(button) {
+            const codeBlock = button.nextElementSibling;
+            const textToCopy = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const originalText = button.textContent;
+                button.textContent = '已复制!';
+                button.style.backgroundColor = 'rgba(163, 184, 153, 0.3)';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.backgroundColor = '';
+                }, 2000);
+            }).catch(err => {
+                console.error('复制失败:', err);
+                button.textContent = '复制失败';
+                setTimeout(() => {
+                    button.textContent = '复制代码';
+                }, 2000);
+            });
+        }
+
+        // 返回顶部功能
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // 监听滚动显示/隐藏返回顶部按钮
+        window.addEventListener('scroll', () => {
+            const backToTopButton = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+
+        // 平滑滚动到锚点
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80, // 考虑固定导航的高度
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // 页面加载完成后的动画效果
+        window.addEventListener('load', () => {
+            document.querySelectorAll('section').forEach((section, index) => {
+                setTimeout(() => {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }, 100 * index);
+            });
+        });
+    </script>
+</body>
+</html>
